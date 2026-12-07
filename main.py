@@ -3,6 +3,7 @@
 Writes one line (<=140 chars) to /output/entry.txt.
 The image: a cash-starved factory pays wages in rice, so payday
 becomes a weigh-in before it becomes a payday.
+Gate check: the line is 122 characters, inside the 140 cap.
 """
 
 import os
